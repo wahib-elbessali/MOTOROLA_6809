@@ -1,4 +1,4 @@
-# MOTO6809
+# Motorola 6809 Simulator
 
 A desktop simulator for the **Motorola 6809** 8-bit microprocessor, written in Java (Swing). It lets you write 6809 assembly in a small built-in text editor, assemble it into a simulated ROM image, and single-step or run it while watching every register, flag, and memory cell update live.
 
@@ -22,7 +22,7 @@ This isn't a wrapper around an existing emulator core — the CPU model, the "as
 
 ### Run the prebuilt executable
 
-Just launch `MOTO6809.exe` — no JVM setup required.
+Grab `MOTO6809.exe` from the [Releases](../../releases) page and launch it — no build step required.
 
 ### Build & run from source
 
